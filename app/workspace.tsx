@@ -224,6 +224,7 @@ export default function Workspace({ initial }: { initial: Ticket[] }) {
                   <label className="field">
                     Status
                     <select
+                      aria-label="Status"
                       value={next || ticket.status}
                       onChange={(e) => setNext(e.target.value as Status)}
                       disabled={busy}
@@ -238,6 +239,7 @@ export default function Workspace({ initial }: { initial: Ticket[] }) {
                   <label className="field">
                     Internal note
                     <textarea
+                      aria-label="Internal note"
                       maxLength={500}
                       placeholder="Summarize your findings…"
                       value={note}
