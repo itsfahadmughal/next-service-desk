@@ -9,7 +9,8 @@
     "test": "node --test --experimental-strip-types tests/*.test.ts",
     "typecheck": "tsc --noEmit",
     "test:e2e": "playwright test",
-    "test:smoke": "node scripts/smoke.mjs"
+    "test:smoke": "node scripts/smoke.mjs",
+    "test:screenshots": "playwright test --config playwright.screenshots.config.ts"
   },
   "dependencies": {
     "next": "15.5.31",

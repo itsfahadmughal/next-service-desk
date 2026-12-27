@@ -31,3 +31,18 @@ AI-assisted development; the demo is intended for code walkthroughs, learning an
 After building, run `npx playwright install chromium` and `npm run test:e2e`. The user-flow spec searches, opens a ticket, changes status, adds a note, checks server-backed refresh and resets an empty search. The CI workflow runs unit tests, production build and this browser test.
 
 For a network-level smoke test after a production build, run `npm run test:smoke`. It launches a local server, checks the rendered homepage and eight synthetic tickets, updates a ticket via HTTP, verifies validation and checks that the update persists in the running process.
+
+## Demo screenshots
+
+Each successful CI run captures a desktop and a mobile screenshot from the compiled Next.js app running on a fresh production server with synthetic tickets (not a mock or static screenshot). Open the run on the repository's **Actions** tab, then download the **demo-screenshots** artifact.
+
+To capture screenshots locally after building:
+
+```bash
+npx playwright install chromium
+npm run test:screenshots
+```
+
+The PNG files are written below `test-results/screenshots/`.
+
+This full-stack demo requires a running Node.js server for its REST routes; it cannot be deployed as a functional demo on GitHub Pages. Screenshots are a visual preview, not a hosted application.
